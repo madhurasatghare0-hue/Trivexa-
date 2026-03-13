@@ -127,7 +127,7 @@ export default function Footer() {
               </div>
 
               {/* Phone */}
-              <div className="flex items-center gap-3">
+              {/* <div className="flex items-center gap-3">
                 <div
                   className="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 text-xs"
                   style={{ background: "rgba(74,37,128,0.4)", color: "#F47B20" }}
@@ -143,7 +143,7 @@ export default function Footer() {
                 >
                   +91 96650 35299
                 </a>
-              </div>
+              </div> */}
 
               {/* Website */}
               <div className="flex items-center gap-3">

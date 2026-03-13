@@ -24,8 +24,10 @@ export default function Leadership() {
               <div className="text-sm" style={{ color: "rgba(255,255,255,0.65)" }}>{l.title}</div>
             </div>
             <div className="px-8 py-6 flex flex-wrap gap-2">
-              {[l.cert, l.experience, "Founder"].map((tag, i) => (
-                <span key={i} className="px-3 py-1 rounded-full text-xs font-bold text-purple-800 border border-purple-200 bg-purple-50">{tag}</span>
+              {[l.cert, "Founder"].map((tag, i) => (
+                <span key={i} className="px-3 py-1 rounded-full text-xs font-bold text-purple-800 border border-purple-200 bg-purple-50">
+                  {tag}
+                </span>
               ))}
             </div>
             {/* Meeting image below tags */}

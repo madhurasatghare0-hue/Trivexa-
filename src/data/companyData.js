@@ -7,20 +7,19 @@ export const companyData = {
     quoteAuthor: "Managing Partner, Trivexa Intelligence Solutions India LLP",
   },
   leadership: {
-    name: "Pratik Patil",
-    title: "Director & Founder",
-    cert: "CCNA Certified",
-    experience: "10+ Years",
-    bio: "CCNA-certified networking professional with over 10 years of experience in industrial CCTV surveillance, fiber optic infrastructure, LAN/WAN architecture, switch configuration, and AI-enabled security systems.",
-    founded: "Founder of New Vision Enterprise (2016)",
-    clients: [
-      "Camlin Fine Sciences",
-      "Viraj Profiles Pvt Ltd",
-      "Aarti Drugs Ltd",
-      "Palghar Superintendent of Police",
-      "Reliance Jio",
-    ],
-  },
+  name: "Pratik Patil",
+  title: "Director & Founder",
+  cert: "CCNA Certified",
+  bio: "CCNA-certified networking professional with experience in industrial CCTV surveillance, fiber optic infrastructure, LAN/WAN architecture, switch configuration, and AI-enabled security systems.",
+  founded: "Founder of New Vision Enterprise (2016)",
+  clients: [
+    "Camlin Fine Sciences",
+    "Viraj Profiles Pvt Ltd",
+    "Aarti Drugs Ltd",
+    "Palghar Superintendent of Police",
+    "Reliance Jio",
+  ],
+},
   capabilities: [
     {
       icon: "◈",

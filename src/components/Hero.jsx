@@ -1,7 +1,6 @@
 import { companyData } from "../data/companyData";
 
 const stats = [
-  { num: "10+", label: "Years Experience" },
   { num: "50+", label: "Projects Executed" },
   { num: "3", label: "Core Domains" },
 ];
@@ -47,7 +46,7 @@ export default function Hero() {
             </a>
           </div>
 
-          <div className="grid grid-cols-3 gap-5 mt-12 pt-10" style={{ borderTop: "1px solid rgba(255,255,255,0.1)" }}>
+          <div className="grid grid-cols-2 gap-5 mt-12 pt-10" style={{ borderTop: "1px solid rgba(255,255,255,0.1)" }}>
             {stats.map((s, i) => (
               <div key={i}>
                 <div className="text-3xl font-black text-white leading-none mb-1">
@@ -71,10 +70,10 @@ export default function Hero() {
               </div>
             </div>
           </div>
-          <div className="absolute -top-4 -right-4 rounded-xl px-5 py-3 text-center" style={{ background: "linear-gradient(135deg, #4A2580, #6B3BAF)", boxShadow: "0 8px 32px rgba(74,37,128,0.5)" }}>
+          {/* <div className="absolute -top-4 -right-4 rounded-xl px-5 py-3 text-center" style={{ background: "linear-gradient(135deg, #4A2580, #6B3BAF)", boxShadow: "0 8px 32px rgba(74,37,128,0.5)" }}>
             <div className="text-2xl font-black text-white leading-none">10<span style={{ color: "#F47B20" }}>+</span></div>
             <div className="text-xs mt-0.5" style={{ color: "rgba(255,255,255,0.6)" }}>Years</div>
-          </div>
+          </div> */}
         </div>
 
       </div>
